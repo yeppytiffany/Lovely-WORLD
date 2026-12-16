@@ -1,0 +1,6 @@
+{
+  "name": "心語 Pulse",
+  "description": "專為情侶與親密關係打造的溫柔陪伴空間：包含情侶專屬圈、匿名故事與語音分享、24 題實景體驗測試，以及解憂信箱與專家 Q&A。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

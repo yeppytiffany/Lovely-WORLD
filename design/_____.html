@@ -1,0 +1,425 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>情侶專屬圈 — 心語 Pulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87c940305ff1495c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-accent': '#A6564C',
+        'soft-blush': '#F3ECE3',
+        'light-primary': '#883F36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A6564C',
+        'light-on-primary-container': '#FFECE9',
+        'light-secondary': '#7C544F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC8C1',
+        'light-on-secondary-container': '#79514C',
+        'light-tertiary': '#00614A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#187B61',
+        'light-on-tertiary-container': '#B6FFE3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF6F0',
+        'light-on-background': '#221A19',
+        'light-surface': '#FAF6F0',
+        'light-surface-dim': '#E8DFD5',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFDF9',
+        'light-surface-container-low': '#F3ECE3',
+        'light-surface-container': '#EDE4D9',
+        'light-surface-container-high': '#E6DDD1',
+        'light-surface-container-highest': '#DFD5C8',
+        'light-on-surface': '#221A19',
+        'light-surface-variant': '#EDE4D9',
+        'light-on-surface-variant': '#544340',
+        'light-outline': '#877270',
+        'light-outline-variant': '#E2D7CB',
+        'light-inverse-surface': '#372E2D',
+        'light-inverse-on-surface': '#FAF6F0',
+        'light-inverse-primary': '#FFB4AA',
+        'dark-primary': '#FFB4AA',
+        'dark-on-primary': '#591B15',
+        'dark-primary-container': '#A6564C',
+        'dark-on-primary-container': '#FFECE9',
+        'dark-secondary': '#EEBAB3',
+        'dark-on-secondary': '#482723',
+        'dark-secondary-container': '#623D38',
+        'dark-on-secondary-container': '#DBA9A2',
+        'dark-tertiary': '#7FD7B8',
+        'dark-on-tertiary': '#00382A',
+        'dark-tertiary-container': '#187B61',
+        'dark-on-tertiary-container': '#B6FFE3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191211',
+        'dark-on-background': '#EFDFDD',
+        'dark-surface': '#191211',
+        'dark-surface-dim': '#191211',
+        'dark-surface-bright': '#403736',
+        'dark-surface-container-lowest': '#130D0C',
+        'dark-surface-container-low': '#221A19',
+        'dark-surface-container': '#261E1D',
+        'dark-surface-container-high': '#312827',
+        'dark-surface-container-highest': '#3C3331',
+        'dark-on-surface': '#EFDFDD',
+        'dark-surface-variant': '#544340',
+        'dark-on-surface-variant': '#DAC1BE',
+        'dark-outline': '#A28C89',
+        'dark-outline-variant': '#544340',
+        'dark-inverse-surface': '#EFDFDD',
+        'dark-inverse-on-surface': '#372E2D',
+        'dark-inverse-primary': '#94483F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;family=Noto+Serif+TC:wght@600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html, body { font-family: "Poppins", "Noto Sans TC", sans-serif; }
+    .font-headline, .font-display { font-family: "Playfair", "Noto Serif TC", serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface">
+  <div class="min-h-screen bg-light-surface text-light-on-surface flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between max-w-md mx-auto w-full">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">心語 Pulse</span>
+      </div>
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="查看通知" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg max-w-md mx-auto w-full">
+
+      <!-- Page Header & Private Space Badge -->
+      <section class="flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">lock</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">僅限 小安 &amp; 阿哲 可見</span>
+          </div>
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">情侶專屬圈</h1>
+        </div>
+        <!-- COMPONENT: button-with-icon -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_photo_alternate</span>
+          <span data-design-text-token="label-lg">發動態</span>
+        </button>
+      </section>
+
+      <!-- Special Anniversaries Card -->
+      <section aria-label="特別紀念日">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <!-- COMPONENT: avatar-image -->
+              <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="小安與阿哲頭像" class="w-10 h-10 rounded-full overflow-hidden bg-light-surface-container border border-light-outline-variant shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5v_f9RizI-k3aZP-BwqeKIpPyDaaHV9vlECrjvxRmBQnHDn0zA__EqHN-rItbuCX1px0gOxIBIuUpjYbv19JW7Vu4dRHzBF7XKYRtx4DTEbMife_NhzeeHDtQxnNA_gOcGWBeY6QYtKZjd9GDKxp9Tq_00o9vFIs3t5eaOEkEEyB4001yivKIamRxzxXP4hyfAY2eMFoOgHmcawIZCkOR0kJvVbGxso9uDLKM5uJ62Mi_hxjHyMuGkQ" alt="小安與阿哲" class="w-full h-full object-cover" data-stitch-original-src="6899f991db9b3ce4===../../images/avatar_couple_1.jpg">
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">我們已經在一起</span>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-display text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">730</span>
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">天</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">event</span>
+              <span data-design-text-token="label-sm">新增紀念日</span>
+            </button>
+          </header>
+
+          <!-- Milestone Chips Row -->
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="p-gutter-sm rounded-md bg-light-surface-container-low flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">兩週年紀念</span>
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">還有 12 天</span>
+            </div>
+            <div class="p-gutter-sm rounded-md bg-light-surface-container-low flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">第一次旅行</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">310 天</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Mood & Unhappy Reason Check-in Card -->
+      <section aria-label="心情與情緒紀錄">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">今天心情怎麼樣？</h2>
+              <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">阿哲 10 分鐘前：有點疲憊，想回家吃飯</p>
+            </div>
+          </header>
+
+          <!-- Mood Selector Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="radiogroup" aria-label="選擇此刻心情">
+            <button type="button" onclick="selectMood(this, &#39;happy&#39;)" class="mood-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">sentiment_satisfied</span>
+              <span data-design-text-token="label-sm">開心</span>
+            </button>
+
+            <button type="button" onclick="selectMood(this, &#39;calm&#39;)" class="mood-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">spa</span>
+              <span data-design-text-token="label-sm">平靜</span>
+            </button>
+
+            <button type="button" onclick="selectMood(this, &#39;unhappy&#39;)" class="mood-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">sentiment_dissatisfied</span>
+              <span data-design-text-token="label-sm">有點不開心</span>
+            </button>
+
+            <button type="button" onclick="selectMood(this, &#39;hug&#39;)" class="mood-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">volunteer_activism</span>
+              <span data-design-text-token="label-sm">需要抱抱</span>
+            </button>
+          </div>
+
+          <!-- Why Unhappy / Mood Note Box -->
+          <div id="unhappy-reason-box" class="p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-gutter-sm">
+            <label for="mood-note-input" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+              記下為什麼不開心，讓對方更懂你：
+            </label>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" onclick="toggleReasonTag(this)" class="reason-tag px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-primary text-light-primary font-label text-label-sm transition-colors duration-state-change">
+                <span data-design-text-token="label-sm"># 回訊息太慢</span>
+              </button>
+              <button type="button" onclick="toggleReasonTag(this)" class="reason-tag px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change">
+                <span data-design-text-token="label-sm"># 溝通語氣太急</span>
+              </button>
+              <button type="button" onclick="toggleReasonTag(this)" class="reason-tag px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change">
+                <span data-design-text-token="label-sm"># 工作好累</span>
+              </button>
+            </div>
+            <textarea id="mood-note-input" rows="2" placeholder="寫下此刻的小情緒，或希望對方怎麼陪你⋯⋯" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md p-gutter-sm focus:border-light-primary focus:ring-0">下午忙到沒時間吃飯，看到訊息又很簡短，突然覺得有點委屈。</textarea>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">傳送後對方會收到溫柔提醒</span>
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shrink-0">
+              <span data-design-text-token="label-lg">分享給對方</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Private Couple Moments Feed -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">專屬朋友圈動態</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">共 48 則紀錄</span>
+        </div>
+
+        <!-- Moment 1: Photo Dinner -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="阿哲頭像" class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">哲</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">阿哲</h3>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">今天 20:15 · 家裡餐桌</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low text-light-primary font-label text-label-sm">
+              <span data-design-text-token="label-sm">幸福</span>
+            </span>
+          </header>
+
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRPk7So_wksVpuiTvO9CHUI--3Tm87o4emrkOTeEn7HRWpnzbg03xzHkbDqYBb2nMOkZfScwtzX4XZV2lPIwwJS9hED29S2lx_sb51OJ7Wr1jBRMlXqxbQLkZaJ5Igh5GCEjel8JSHB8_VT-Q6aK8U_g5QHqfo24G98ORrQdC5UTIUN7O0z_AqAWziOEsVDFuNnR6u8JJQai2Ahp51sCzAvMTK8e38XbhEh7HOOlarNZKUehSNLWZgTkhWZMM" alt="溫馨的兩人晚餐" class="w-full h-44 object-cover rounded-md" data-stitch-original-src="24f68bf2a468fc3f===../../images/moment_home_cooking.jpg">
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            下班一起煮了番茄燉牛腩，雖然味道偏鹹一點點，但兩個人邊吃邊笑的感覺真好。
+          </p>
+
+          <!-- Partner Interaction Reply -->
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              <span class="font-title text-light-on-surface">小安：</span>下次我負責切菜，你負責試吃！
+            </p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              <span data-design-text-token="label-sm">已送出愛心</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary font-label text-label-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble_outline</span>
+              <span data-design-text-token="label-sm">回覆這則動態</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Moment 2: Mood / Unhappy Reflection -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="小安頭像" class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">安</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">小安</h3>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">昨天 22:40 · 情緒紀錄</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">有點不開心</span>
+            </span>
+          </header>
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            昨晚因為臨時加班沒能趕上約好的電影，心裡有點失落，不是生你的氣，只是很想見你。
+          </p>
+
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              <span class="font-title text-light-on-surface">阿哲：</span>收到！這週五我訂好座位，再買你最愛的熱拿鐵補看。
+            </p>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-2 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../home/HomeHub.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">首頁</span>
+        </a>
+        <a href="../stories/StoryFeed.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">auto_stories</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">故事</span>
+        </a>
+        <a href="../moments/CoupleMoments.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">二人圈</span>
+        </a>
+        <a href="../quiz/ExperienceTest.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">psychology</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">測試</span>
+        </a>
+        <a href="../support/MailboxAndQA.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">mail</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">解憂</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function selectMood(btn, mood) {
+      document.querySelectorAll('.mood-chip').forEach(function (el) {
+        el.className = 'mood-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low';
+      });
+      btn.className = 'mood-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change';
+
+      var label = document.querySelector('label[for="mood-note-input"]');
+      if (mood === 'unhappy') {
+        label.textContent = '記下為什麼不開心，讓對方更懂你：';
+      } else if (mood === 'hug') {
+        label.textContent = '想獲得什麼樣的抱抱或陪伴？';
+      } else {
+        label.textContent = '想對另一半說些什麼？';
+      }
+    }
+
+    function toggleReasonTag(btn) {
+      var isSelected = btn.classList.contains('border-light-primary');
+      if (isSelected) {
+        btn.className = 'reason-tag px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change';
+      } else {
+        btn.className = 'reason-tag px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-primary text-light-primary font-label text-label-sm transition-colors duration-state-change';
+      }
+    }
+  </script>
+
+
+</body></html>

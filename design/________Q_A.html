@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>解憂信箱與專家 Q&amp;A — 心語 Pulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87c940305ff1495c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-accent': '#A6564C',
+        'soft-blush': '#F3ECE3',
+        'light-primary': '#883F36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A6564C',
+        'light-on-primary-container': '#FFECE9',
+        'light-secondary': '#7C544F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC8C1',
+        'light-on-secondary-container': '#79514C',
+        'light-tertiary': '#00614A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#187B61',
+        'light-on-tertiary-container': '#B6FFE3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF6F0',
+        'light-on-background': '#221A19',
+        'light-surface': '#FAF6F0',
+        'light-surface-dim': '#E8DFD5',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFDF9',
+        'light-surface-container-low': '#F3ECE3',
+        'light-surface-container': '#EDE4D9',
+        'light-surface-container-high': '#E6DDD1',
+        'light-surface-container-highest': '#DFD5C8',
+        'light-on-surface': '#221A19',
+        'light-surface-variant': '#EDE4D9',
+        'light-on-surface-variant': '#544340',
+        'light-outline': '#877270',
+        'light-outline-variant': '#E2D7CB',
+        'light-inverse-surface': '#372E2D',
+        'light-inverse-on-surface': '#FAF6F0',
+        'light-inverse-primary': '#FFB4AA',
+        'dark-primary': '#FFB4AA',
+        'dark-on-primary': '#591B15',
+        'dark-primary-container': '#A6564C',
+        'dark-on-primary-container': '#FFECE9',
+        'dark-secondary': '#EEBAB3',
+        'dark-on-secondary': '#482723',
+        'dark-secondary-container': '#623D38',
+        'dark-on-secondary-container': '#DBA9A2',
+        'dark-tertiary': '#7FD7B8',
+        'dark-on-tertiary': '#00382A',
+        'dark-tertiary-container': '#187B61',
+        'dark-on-tertiary-container': '#B6FFE3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191211',
+        'dark-on-background': '#EFDFDD',
+        'dark-surface': '#191211',
+        'dark-surface-dim': '#191211',
+        'dark-surface-bright': '#403736',
+        'dark-surface-container-lowest': '#130D0C',
+        'dark-surface-container-low': '#221A19',
+        'dark-surface-container': '#261E1D',
+        'dark-surface-container-high': '#312827',
+        'dark-surface-container-highest': '#3C3331',
+        'dark-on-surface': '#EFDFDD',
+        'dark-surface-variant': '#544340',
+        'dark-on-surface-variant': '#DAC1BE',
+        'dark-outline': '#A28C89',
+        'dark-outline-variant': '#544340',
+        'dark-inverse-surface': '#EFDFDD',
+        'dark-inverse-on-surface': '#372E2D',
+        'dark-inverse-primary': '#94483F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;family=Noto+Serif+TC:wght@600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html, body { font-family: "Poppins", "Noto Sans TC", sans-serif; }
+    .font-headline, .font-display { font-family: "Playfair", "Noto Serif TC", serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface">
+  <div class="min-h-screen bg-light-surface text-light-on-surface flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between max-w-md mx-auto w-full">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">心語 Pulse</span>
+      </div>
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="查看通知" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg max-w-md mx-auto w-full">
+
+      <!-- Page Header -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">解憂信箱與專家 Q&amp;A</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">把說不出口的困惑交給信箱，或看看心理師怎麼解讀</p>
+      </section>
+
+      <!-- Segmented Tab Switcher -->
+      <div role="tablist" aria-label="功能切換" class="grid grid-cols-2 gap-gutter-xs p-1 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+        <button id="tab-mailbox" role="tab" aria-selected="true" type="button" onclick="switchSupportTab(&#39;mailbox&#39;)" class="py-2 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">解憂信箱</span>
+        </button>
+        <button id="tab-qa" role="tab" aria-selected="false" type="button" onclick="switchSupportTab(&#39;qa&#39;)" class="py-2 rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface">
+          <span data-design-text-token="label-lg">專家 Q&amp;A</span>
+        </button>
+      </div>
+
+      <!-- Panel 1: 解憂信箱 -->
+      <section id="panel-mailbox" role="tabpanel" aria-labelledby="tab-mailbox" class="flex flex-col gap-gutter-md">
+
+        <!-- Anonymous Compose Callout Card -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">匿名寫下你的煩惱</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              全程隱藏個人資訊，由認證心理師與暖心伴侶社群為你回信。
+            </p>
+          </div>
+          <footer>
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span data-design-text-token="label-lg">匿名投遞煩惱</span>
+            </button>
+          </footer>
+        </article>
+
+        <h2 class="font-headline text-headline-sm text-light-on-surface pt-gutter-xs" data-design-text-token="headline-sm">近期暖心回信</h2>
+
+        <!-- Mailbox Letter 1 -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <!-- COMPONENT: avatar-initials -->
+              <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="匿名投遞者" class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">匿</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">海鹽檸檬 · 交往 3 年</h3>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">已收到 6 封回信</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">昨天</span>
+          </header>
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            「最近討論未來要不要一起買房，每次聊到預算他就沉默，我不知道該繼續問還是先緩緩⋯⋯」
+          </p>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-tertiary" data-design-text-token="label-sm">林語晴 諮商心理師 回信摘要</span>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              沉默往往不是逃避，而是他在消化現實壓力。試著把話題從「買不買房」拉回「我們理想的生活樣貌」，能降低焦慮。
+            </p>
+          </div>
+        </article>
+
+        <!-- Mailbox Letter 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="匿名投遞者" class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">匿</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">週三的貓 · 遠距離 1 年</h3>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">已收到 4 封回信</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 天前</span>
+          </header>
+
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            「彼此工作都變忙之後，視訊時間越來越短，總覺得自己是不是變成了對方待辦清單上的最後一項。」
+          </p>
+        </article>
+
+      </section>
+
+      <!-- Panel 2: 專家 Q&A (hidden by default, toggleable) -->
+      <section id="panel-qa" role="tabpanel" aria-labelledby="tab-qa" class="hidden flex flex-col gap-gutter-md">
+
+        <!-- Expert 1 Q&A Card -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="林語晴心理師" class="w-12 h-12 rounded-full overflow-hidden bg-light-surface-container border border-light-outline-variant shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCm5nFJuNEZuCWxyvGmNd-BgYTDt0O54TIIYxUG8Vl7hMfiSJeM3TzXtbJo7w8KRf-J75aVFJ7yBuBgoWb-tmX5rPGau3cU11X2ncMXoKmOQDFWQ9jeSxscmp1Asd8OIVJfHgd8EN40HQtBCgS3Q_VZHUsbnTPSPN4Jm-upeoGfgY12H1fNHeswhDi7KfuWtZqwoDE3n_OQWFh3-lGCHMV9a2mnBF9tSPw5PZMwrMhkvqaD1HXwONEJXOfG" alt="林語晴心理師" class="w-full h-full object-cover" data-stitch-original-src="6338cfe1fec0ac9e===../../images/avatar_expert_lin.jpg">
+              </div>
+              <div class="flex flex-col">
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">林語晴 諮商心理師</h2>
+                <span class="inline-flex items-center gap-gutter-xs text-light-tertiary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-label-sm" aria-hidden="true">verified</span>
+                  <span data-design-text-token="label-sm">伴侶依附與親密關係</span>
+                </span>
+              </div>
+            </div>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+              Q：為什麼每次我想深談，伴侶就想逃避或滑手機？
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              在「追逐—退縮」循環裡，退縮方常因為害怕衝突升級而選擇關閉訊號。建議先用「我感覺⋯⋯」取代指責，並約定清楚的對話時間長度。
+            </p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">342 人覺得有幫助</span>
+            <button type="button" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">向專家提問</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Expert 2 Q&A Card -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="陳柏宇治療師" class="w-12 h-12 rounded-full overflow-hidden bg-light-surface-container border border-light-outline-variant shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9KASfTkheEGiM9VnU3pMerPzyRxlPBvB-tFQ2Tm_tdDuJr7w_yr46OMoBAylA0_UyB7HJV_VQPUc7yT9V1qdcbE_gnydaQz_gks_tgjINoLtb7PdrqRjCQqcLdlMdFSL4SUDPbfr45bxYyAhoIl6P-n_m5NwCB44olfewDSluV8ZsNI-vKAt2gwxLGdrh-5IYyeF_wX0aTGK43bzznIs9NT4OkCHu6-nJGK8Ji7_ifzAr29cjg1lUw8J-" alt="陳柏宇治療師" class="w-full h-full object-cover" data-stitch-original-src="97ca20cf5e60f05c===../../images/avatar_expert_chen.jpg">
+              </div>
+              <div class="flex flex-col">
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">陳柏宇 伴侶治療師</h2>
+                <span class="inline-flex items-center gap-gutter-xs text-light-tertiary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-label-sm" aria-hidden="true">verified</span>
+                  <span data-design-text-token="label-sm">同居磨合與界線協商</span>
+                </span>
+              </div>
+            </div>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+              Q：同居後覺得個人空間變少，提出來會不會很傷感情？
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              健康的親密需要「獨處的氧氣」。主動表達對獨處時間的需求，同時讓對方知道這不代表愛減少了，反而能讓相處更長久。
+            </p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">218 人覺得有幫助</span>
+            <button type="button" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">向專家提問</span>
+            </button>
+          </footer>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-2 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../home/HomeHub.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">首頁</span>
+        </a>
+        <a href="../stories/StoryFeed.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">auto_stories</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">故事</span>
+        </a>
+        <a href="../moments/CoupleMoments.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">favorite</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">二人圈</span>
+        </a>
+        <a href="../quiz/ExperienceTest.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">psychology</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">測試</span>
+        </a>
+        <a href="../support/MailboxAndQA.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mail</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">解憂</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function switchSupportTab(tab) {
+      var tabMailbox = document.getElementById('tab-mailbox');
+      var tabQa = document.getElementById('tab-qa');
+      var panelMailbox = document.getElementById('panel-mailbox');
+      var panelQa = document.getElementById('panel-qa');
+
+      if (tab === 'qa') {
+        tabMailbox.setAttribute('aria-selected', 'false');
+        tabMailbox.className = 'py-2 rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface';
+        tabQa.setAttribute('aria-selected', 'true');
+        tabQa.className = 'py-2 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg transition-colors duration-state-change';
+        panelMailbox.classList.add('hidden');
+        panelQa.classList.remove('hidden');
+      } else {
+        tabQa.setAttribute('aria-selected', 'false');
+        tabQa.className = 'py-2 rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface';
+        tabMailbox.setAttribute('aria-selected', 'true');
+        tabMailbox.className = 'py-2 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg transition-colors duration-state-change';
+        panelQa.classList.add('hidden');
+        panelMailbox.classList.remove('hidden');
+      }
+    }
+
+    if (window.location.hash === '#expert-qa') {
+      switchSupportTab('qa');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>故事分享 — 心語 Pulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87c940305ff1495c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-accent': '#A6564C',
+        'soft-blush': '#F3ECE3',
+        'light-primary': '#883F36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A6564C',
+        'light-on-primary-container': '#FFECE9',
+        'light-secondary': '#7C544F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC8C1',
+        'light-on-secondary-container': '#79514C',
+        'light-tertiary': '#00614A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#187B61',
+        'light-on-tertiary-container': '#B6FFE3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF6F0',
+        'light-on-background': '#221A19',
+        'light-surface': '#FAF6F0',
+        'light-surface-dim': '#E8DFD5',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFDF9',
+        'light-surface-container-low': '#F3ECE3',
+        'light-surface-container': '#EDE4D9',
+        'light-surface-container-high': '#E6DDD1',
+        'light-surface-container-highest': '#DFD5C8',
+        'light-on-surface': '#221A19',
+        'light-surface-variant': '#EDE4D9',
+        'light-on-surface-variant': '#544340',
+        'light-outline': '#877270',
+        'light-outline-variant': '#E2D7CB',
+        'light-inverse-surface': '#372E2D',
+        'light-inverse-on-surface': '#FAF6F0',
+        'light-inverse-primary': '#FFB4AA',
+        'dark-primary': '#FFB4AA',
+        'dark-on-primary': '#591B15',
+        'dark-primary-container': '#A6564C',
+        'dark-on-primary-container': '#FFECE9',
+        'dark-secondary': '#EEBAB3',
+        'dark-on-secondary': '#482723',
+        'dark-secondary-container': '#623D38',
+        'dark-on-secondary-container': '#DBA9A2',
+        'dark-tertiary': '#7FD7B8',
+        'dark-on-tertiary': '#00382A',
+        'dark-tertiary-container': '#187B61',
+        'dark-on-tertiary-container': '#B6FFE3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191211',
+        'dark-on-background': '#EFDFDD',
+        'dark-surface': '#191211',
+        'dark-surface-dim': '#191211',
+        'dark-surface-bright': '#403736',
+        'dark-surface-container-lowest': '#130D0C',
+        'dark-surface-container-low': '#221A19',
+        'dark-surface-container': '#261E1D',
+        'dark-surface-container-high': '#312827',
+        'dark-surface-container-highest': '#3C3331',
+        'dark-on-surface': '#EFDFDD',
+        'dark-surface-variant': '#544340',
+        'dark-on-surface-variant': '#DAC1BE',
+        'dark-outline': '#A28C89',
+        'dark-outline-variant': '#544340',
+        'dark-inverse-surface': '#EFDFDD',
+        'dark-inverse-on-surface': '#372E2D',
+        'dark-inverse-primary': '#94483F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;family=Noto+Serif+TC:wght@600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html, body { font-family: "Poppins", "Noto Sans TC", sans-serif; }
+    .font-headline, .font-display { font-family: "Playfair", "Noto Serif TC", serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface">
+  <div class="min-h-screen bg-light-surface text-light-on-surface flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between max-w-md mx-auto w-full">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">心語 Pulse</span>
+      </div>
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="查看通知" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg max-w-md mx-auto w-full">
+
+      <!-- Page Header & Anonymous Notice -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">visibility_off</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">全站匿名分享 · 不用實名制</span>
+          </div>
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">故事分享</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">用文字或聲音自在訴說，讓真實共鳴陪你們走一段路</p>
+        </div>
+
+        <!-- Dual Compose Actions: Text & Voice -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">匿名寫故事</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleVoiceRecorder()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mic</span>
+            <span data-design-text-token="label-lg">匿名說語音</span>
+          </button>
+        </div>
+
+        <!-- Inline Anonymous Voice Recorder (hidden by default) -->
+        <div id="voice-recorder-panel" class="hidden bg-light-surface-container-lowest border border-light-primary rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">錄製匿名語音故事</span>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">00:00 / 03:00</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            系統將自動隱藏帳號並提供溫柔變聲選項，放心說出心裡的話。
+          </p>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <button type="button" onclick="toggleVoiceRecorder()" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">先收起</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">fiber_manual_record</span>
+              <span data-design-text-token="label-lg">開始錄音</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Chips -->
+      <section aria-label="故事分類篩選" class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+        <!-- COMPONENT: chip-filter-selected -->
+        <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" onclick="filterStories(this, &#39;all&#39;)" class="story-filter inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">全部故事</span>
+        </button>
+
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="filterStories(this, &#39;voice&#39;)" class="story-filter inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">graphic_eq</span>
+          <span data-design-text-token="label-sm">語音故事</span>
+        </button>
+
+        <!-- COMPONENT: chip-action -->
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="filterStories(this, &#39;daily&#39;)" class="story-filter inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-sm">同居日常</span>
+        </button>
+
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="filterStories(this, &#39;distance&#39;)" class="story-filter inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-sm">遠距離</span>
+        </button>
+
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" onclick="filterStories(this, &#39;repair&#39;)" class="story-filter inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-sm">吵架和好</span>
+        </button>
+      </section>
+
+      <!-- Story Cards Feed -->
+      <section class="flex flex-col gap-gutter-md">
+
+        <!-- Story 1: Anonymous Photo + Text -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-category="daily" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="story-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <!-- COMPONENT: avatar-initials -->
+              <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="匿名星語頭像" class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">匿</span>
+              </div>
+              <div class="flex flex-col">
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">匿名星語 #042</h2>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">同居日常 · 2 小時前</p>
+              </div>
+            </div>
+            <button type="button" aria-label="收藏這篇故事" class="text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">bookmark_border</span>
+            </button>
+          </header>
+
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_xCCsottoSsv9GZ_5eE07LV7NkhD9RyHHHmFYbYxGjskv4OyKD5M7jZy4HmKmst4FsaFzla-EwNXSZdv-52UVlKEmVJYTzS4MLxkv6RBTsII4am3bLwimlAJMimHbH02_bHBbr2Cz7ToB4QcHIjEhJEcBdnzFu3PzUbgrhUcT2_-2npDFiS6gEpFFnaVZb2h7Vjg9fll0xAzfom7NTM8oR8YGwMLTm5WGpFCZgjJCKGJ3Ztz6W4PNKtPwhtA" alt="陽台上的兩杯咖啡" class="w-full h-44 object-cover rounded-md" data-stitch-original-src="8e2e5487aec15e5f===../../images/story_balcony_coffee.jpg">
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">週日早上的二十分鐘陽台咖啡</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              各自忙完一週後，我們約好週日早上不看手機，只用二十分鐘聊聊這週最開心的三件小事，讓生活重新回到彼此身上。
+            </p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-light-primary font-mono text-mono-sm tabular-nums">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="mono-sm">128</span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant font-mono text-mono-sm tabular-nums">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble_outline</span>
+                <span data-design-text-token="mono-sm">19</span>
+              </button>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm"># 儀式感</span>
+          </footer>
+        </article>
+
+        <!-- Story 2: Anonymous Voice + Photo Story -->
+        <article data-category="distance voice" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="story-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="匿名微光頭像" class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">匿</span>
+              </div>
+              <div class="flex flex-col">
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">匿名微光 #118</h2>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">語音故事 · 遠距離 · 昨天</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low text-light-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-sm" aria-hidden="true">graphic_eq</span>
+              <span data-design-text-token="label-sm">語音</span>
+            </span>
+          </header>
+
+          <!-- Voice Player Bar -->
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+            <button type="button" onclick="toggleVoicePlay(this)" aria-label="播放語音故事" class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </button>
+            <div class="flex-1 flex items-center gap-1 h-8" aria-hidden="true">
+              <span class="w-1 h-3 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-5 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-7 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-4 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-6 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-3 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-5 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-7 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-4 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-6 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-3 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-4 rounded-full bg-light-outline-variant"></span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">01:24</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">隔著兩個城市的雨後散步</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              每次見面我們都不排滿行程，只是牽著手在巷弄裡走一段路。聽著彼此的腳步聲，反而最安心。
+            </p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary font-mono text-mono-sm tabular-nums">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+                <span data-design-text-token="mono-sm">94</span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant font-mono text-mono-sm tabular-nums">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble_outline</span>
+                <span data-design-text-token="mono-sm">12</span>
+              </button>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm"># 聽見共鳴</span>
+          </footer>
+        </article>
+
+        <!-- Story 3: Anonymous Voice + Reflection -->
+        <article data-category="repair voice" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="story-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="匿名旅人頭像" class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">匿</span>
+              </div>
+              <div class="flex flex-col">
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">匿名旅人 #209</h2>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">語音故事 · 吵架和好 · 3 天前</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low text-light-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-sm" aria-hidden="true">graphic_eq</span>
+              <span data-design-text-token="label-sm">語音</span>
+            </span>
+          </header>
+
+          <!-- Voice Player Bar -->
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+            <button type="button" onclick="toggleVoicePlay(this)" aria-label="播放語音故事" class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </button>
+            <div class="flex-1 flex items-center gap-1 h-8" aria-hidden="true">
+              <span class="w-1 h-4 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-6 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-3 rounded-full bg-light-primary"></span>
+              <span class="w-1 h-5 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-7 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-4 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-6 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-3 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-5 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-4 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-3 rounded-full bg-light-outline-variant"></span>
+              <span class="w-1 h-5 rounded-full bg-light-outline-variant"></span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">00:58</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">我們約定的「暫停十分鐘」暗號</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              以前情緒一上來就會講出傷人的話，後來我們約好只要誰說「我需要去倒杯水」，就先暫停十分鐘再回來抱抱。
+            </p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary font-mono text-mono-sm tabular-nums">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+                <span data-design-text-token="mono-sm">215</span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant font-mono text-mono-sm tabular-nums">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble_outline</span>
+                <span data-design-text-token="mono-sm">31</span>
+              </button>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm"># 溝通界線</span>
+          </footer>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-2 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../home/HomeHub.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">首頁</span>
+        </a>
+        <a href="../stories/StoryFeed.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_stories</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">故事</span>
+        </a>
+        <a href="../moments/CoupleMoments.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">favorite</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">二人圈</span>
+        </a>
+        <a href="../quiz/ExperienceTest.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">psychology</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">測試</span>
+        </a>
+        <a href="../support/MailboxAndQA.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">mail</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">解憂</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function filterStories(btn, category) {
+      document.querySelectorAll('.story-filter').forEach(function (el) {
+        el.setAttribute('aria-pressed', 'false');
+        el.className = 'story-filter inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low';
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.className = 'story-filter inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change';
+
+      document.querySelectorAll('.story-card').forEach(function (card) {
+        var cats = (card.getAttribute('data-category') || '').split(' ');
+        if (category === 'all' || cats.indexOf(category) !== -1) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function toggleVoiceRecorder() {
+      var panel = document.getElementById('voice-recorder-panel');
+      if (panel) {
+        panel.classList.toggle('hidden');
+      }
+    }
+
+    function toggleVoicePlay(btn) {
+      var icon = btn.querySelector('.material-symbols-outlined');
+      if (icon.textContent.trim() === 'play_arrow') {
+        icon.textContent = 'pause';
+        btn.setAttribute('aria-label', '暫停語音故事');
+      } else {
+        icon.textContent = 'play_arrow';
+        btn.setAttribute('aria-label', '播放語音故事');
+      }
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,696 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>體驗測試 — 心語 Pulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87c940305ff1495c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-accent': '#A6564C',
+        'soft-blush': '#F3ECE3',
+        'light-primary': '#883F36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A6564C',
+        'light-on-primary-container': '#FFECE9',
+        'light-secondary': '#7C544F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC8C1',
+        'light-on-secondary-container': '#79514C',
+        'light-tertiary': '#00614A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#187B61',
+        'light-on-tertiary-container': '#B6FFE3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF6F0',
+        'light-on-background': '#221A19',
+        'light-surface': '#FAF6F0',
+        'light-surface-dim': '#E8DFD5',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFDF9',
+        'light-surface-container-low': '#F3ECE3',
+        'light-surface-container': '#EDE4D9',
+        'light-surface-container-high': '#E6DDD1',
+        'light-surface-container-highest': '#DFD5C8',
+        'light-on-surface': '#221A19',
+        'light-surface-variant': '#EDE4D9',
+        'light-on-surface-variant': '#544340',
+        'light-outline': '#877270',
+        'light-outline-variant': '#E2D7CB',
+        'light-inverse-surface': '#372E2D',
+        'light-inverse-on-surface': '#FAF6F0',
+        'light-inverse-primary': '#FFB4AA',
+        'dark-primary': '#FFB4AA',
+        'dark-on-primary': '#591B15',
+        'dark-primary-container': '#A6564C',
+        'dark-on-primary-container': '#FFECE9',
+        'dark-secondary': '#EEBAB3',
+        'dark-on-secondary': '#482723',
+        'dark-secondary-container': '#623D38',
+        'dark-on-secondary-container': '#DBA9A2',
+        'dark-tertiary': '#7FD7B8',
+        'dark-on-tertiary': '#00382A',
+        'dark-tertiary-container': '#187B61',
+        'dark-on-tertiary-container': '#B6FFE3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191211',
+        'dark-on-background': '#EFDFDD',
+        'dark-surface': '#191211',
+        'dark-surface-dim': '#191211',
+        'dark-surface-bright': '#403736',
+        'dark-surface-container-lowest': '#130D0C',
+        'dark-surface-container-low': '#221A19',
+        'dark-surface-container': '#261E1D',
+        'dark-surface-container-high': '#312827',
+        'dark-surface-container-highest': '#3C3331',
+        'dark-on-surface': '#EFDFDD',
+        'dark-surface-variant': '#544340',
+        'dark-on-surface-variant': '#DAC1BE',
+        'dark-outline': '#A28C89',
+        'dark-outline-variant': '#544340',
+        'dark-inverse-surface': '#EFDFDD',
+        'dark-inverse-on-surface': '#372E2D',
+        'dark-inverse-primary': '#94483F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;family=Noto+Serif+TC:wght@600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html, body { font-family: "Poppins", "Noto Sans TC", sans-serif; }
+    .font-headline, .font-display { font-family: "Playfair", "Noto Serif TC", serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface">
+  <div class="min-h-screen bg-light-surface text-light-on-surface flex flex-col">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between max-w-md mx-auto w-full">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">心語 Pulse</span>
+      </div>
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="查看通知" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg max-w-md mx-auto w-full">
+
+      <!-- Page Header -->
+      <section class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">體驗測試</h1>
+          <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">24 題實景題庫</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">依主題選擇情境測驗，每題皆附關係解析與溝通建議</p>
+      </section>
+
+      <!-- Category Switcher Chips -->
+      <section aria-label="測驗類型切換" class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+        <button type="button" data-quiz-cat="money" onclick="switchQuizCategory(&#39;money&#39;, this)" class="quiz-cat-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">金錢控管節奏 (8)</span>
+        </button>
+
+        <button type="button" data-quiz-cat="security" onclick="switchQuizCategory(&#39;security&#39;, this)" class="quiz-cat-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-sm">安全感與依附 (8)</span>
+        </button>
+
+        <button type="button" data-quiz-cat="material" onclick="switchQuizCategory(&#39;material&#39;, this)" class="quiz-cat-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-sm">物質與消費觀 (8)</span>
+        </button>
+
+        <button type="button" data-quiz-cat="all" onclick="switchQuizCategory(&#39;all&#39;, this)" class="quiz-cat-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-sm">全部綜合 (24)</span>
+        </button>
+      </section>
+
+      <!-- Active Interactive Quiz Card -->
+      <section id="active-quiz-section" aria-label="進行中的體驗測試">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span id="quiz-cat-label" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">金錢控管節奏 · 實景題</span>
+              <span id="quiz-progress-text" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">01 / 08</span>
+            </div>
+            <!-- Progress Bar -->
+            <div class="w-full h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="quiz-progress-bar" class="w-1/8 h-full rounded-full bg-light-primary transition-all duration-surface-enter" style="width: 12.5%;"></div>
+            </div>
+            <h2 id="quiz-question-title" class="font-headline text-headline-sm text-light-on-surface text-pretty pt-gutter-xs" data-design-text-token="headline-sm">
+              同居後的水電瓦斯與日常採買，你偏好哪種分攤節奏？
+            </h2>
+          </header>
+
+          <!-- Quiz Options -->
+          <div id="quiz-options-container" class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="情境選項">
+            <button type="button" onclick="selectQuizOption(0)" class="quiz-option w-full text-left p-gutter-md rounded-md bg-light-surface-container-low border border-light-primary text-light-on-surface flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
+              <span class="font-body text-body-md" data-design-text-token="body-md">每月各撥固定金額進「共同錢包」，直接從裡面扣款</span>
+              <span class="material-symbols-outlined text-light-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            </button>
+
+            <button type="button" onclick="selectQuizOption(1)" class="quiz-option w-full text-left p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+              <span class="font-body text-body-md" data-design-text-token="body-md">每筆明細記帳，月底再結算並精確平分</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </button>
+
+            <button type="button" onclick="selectQuizOption(2)" class="quiz-option w-full text-left p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+              <span class="font-body text-body-md" data-design-text-token="body-md">按收入比例分擔固定開銷，其餘各自彈性</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </button>
+          </div>
+
+          <!-- Instant Reasonable Answer Explanation -->
+          <div id="quiz-explanation-box" class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs text-light-tertiary">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">lightbulb</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">答案解析與節奏建議</span>
+            </div>
+            <p id="quiz-explanation-text" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              選擇「共同錢包」代表你重視生活的流暢度與信任感，不希望為了幾十元的日常採買反覆催款；建議每季微調一次提撥額度，避免帳戶餘額不足產生摩擦。
+            </p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <button type="button" onclick="prevQuestion()" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-lg hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">上一題</span>
+            </button>
+            <button type="button" onclick="nextQuestion()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg">前往下一題</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Categorized Test Modules -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">三大實景測驗專區</h2>
+
+        <!-- Module 1: 金錢控管節奏 -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">金錢控管與支出節奏</h3>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">8 題實景</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            涵蓋共同錢包、大額消費報備、緊急預備金與理財透明度，對齊兩人的金錢安全邊界。
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1,680 對情侶測試過</span>
+            <button type="button" onclick="jumpToCategory(&#39;money&#39;)" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">切換這組測試</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Module 2: 安全感與依附 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">安全感與依附界線</h3>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">8 題實景</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            針對已讀不回、聚會報備、前任界線與吵架冷靜期，找出彼此最舒服的安心距離。
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2,140 對情侶測試過</span>
+            <button type="button" onclick="jumpToCategory(&#39;security&#39;)" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">切換這組測試</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Module 3: 物質與消費觀 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">物質期待與消費觀</h3>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">8 題實景</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            從節日禮物預算、旅行住宿標準到儲蓄與享樂比例，減少「我覺得浪費、你覺得值得」的落差。
+          </p>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1,310 對情侶測試過</span>
+            <button type="button" onclick="jumpToCategory(&#39;material&#39;)" class="px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">切換這組測試</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-2 max-w-md mx-auto">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../home/HomeHub.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">首頁</span>
+        </a>
+        <a href="../stories/StoryFeed.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">auto_stories</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">故事</span>
+        </a>
+        <a href="../moments/CoupleMoments.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">favorite</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">二人圈</span>
+        </a>
+        <a href="../quiz/ExperienceTest.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">psychology</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">測試</span>
+        </a>
+        <a href="../support/MailboxAndQA.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">mail</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">解憂</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    var quizBank = {
+      money: [
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '同居後的水電瓦斯與日常採買，你偏好哪種分攤節奏？',
+          opts: ['每月各撥固定金額進「共同錢包」，直接從裡面扣款', '每筆明細記帳，月底再結算並精確平分', '按收入比例分擔固定開銷，其餘各自彈性'],
+          exps: [
+            '選擇「共同錢包」代表你重視生活的流暢度與信任感，不希望為了幾十元的日常採買反覆催款；建議每季微調一次提撥額度。',
+            '重視帳目清晰能避免隱性累積的不平衡感，但過度細碎的結算容易消耗浪漫；可設定「超過一定金額才記帳」的門檻。',
+            '按收入比例分擔能讓賺得較少的一方保有生活餘裕與尊嚴，前提是雙方對彼此的收入與固定支出有足夠的透明與共識。'
+          ]
+        },
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '伴侶想買一項超過萬元的個人興趣用品（如相機、電玩），你認為需要事先報備嗎？',
+          opts: ['只要不影響共同儲蓄目標，各自可自由支配', '超過約定金額（如 5,000 元）就先說一聲比較尊重', '希望能先一起討論，確認近期沒有其他大筆支出'],
+          exps: [
+            '你非常看重財務獨立性與個人空間；只要雙方先把「共同儲蓄」扣下來，剩下的私房錢自由使用最能減少控制感。',
+            '設定一個雙方都舒服的「知會門檻」是極佳的折衷方案：不是請求許可，而是讓彼此對家庭現金流心裡有數。',
+            '你偏好高度同步的風險控管，這在籌備買房、結婚或共同基金時非常有幫助，但平時也別忘了保留一點無須報備的小額自由。'
+          ]
+        },
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '外出吃飯結帳時，通常誰付錢會讓你覺得最自在？',
+          opts: ['這頓你請、下頓我請，輪流互相請客', '各自轉帳 AA 制，誰也不欠誰', '由經濟較寬裕或主動邀約的一方多出一些'],
+          exps: [
+            '輪流請客帶有「下一次還要一起吃飯」的期待感，氣氛最自然；只要偶爾金額落差太大時互相補位即可。',
+            '明確的 AA 制能讓關係保持輕盈與對等，特別適合剛交往或各自理財觀獨立的伴侶，減少誰佔誰便宜的心理負擔。',
+            '彈性分擔展現了彼此的體貼與照顧，但受惠方可以用其他方式（如準備小點心、安排行程）平衡心理上的對等感。'
+          ]
+        },
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '如果對方這個月不小心刷卡超支、手頭有點緊，你的第一反應是？',
+          opts: ['先幫忙墊付應急，之後再一起檢視花費原因', '借他周轉但約定好歸還日期，維持界線', '陪他盤點這個月花去哪裡，但不直接替他買單'],
+          exps: [
+            '你願意成為伴侶的後盾，但要留意別讓「幫忙墊付」變成單方面的長期壓力，事後溫和盤點原因才能真正解決問題。',
+            '親兄弟明算帳的態度能保護感情不被金錢債務侵蝕，明確的還款約定反而能讓對方更安心開口求助。',
+            '陪他一起看帳單而不直接代償，能幫助對方建立自主的控管節奏，適合正在練習共同理財的伴侶。'
+          ]
+        },
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '你們對彼此的「薪水、存款與負債」應該透明到什麼程度？',
+          opts: ['交往穩定後就該大致公開，方便規劃未來', '知道彼此的收入區間與有無負債即可，不必看明細', '各自保留隱私，只需對共同帳戶負責'],
+          exps: [
+            '高度透明是建立長期財務信任的基石，能避免未來步入婚姻或買房時才發現預期落差。',
+            '「知道大方向、保留細節」是最常見的舒適區：既能確保沒有隱藏債務風險，又不會覺得存款被監視。',
+            '重視財務隱私代表你們需要更清楚的「共同目標協議」，確保各自管理之餘，共同計畫仍能如期推進。'
+          ]
+        },
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '遇到伴侶的家人或朋友臨時借錢，你希望對方怎麼處理？',
+          opts: ['動用共同積蓄前必須先取得我的同意', '如果是用他自己的私房錢，我尊重他的決定', '無論用哪筆錢，都希望能先跟我商量評估'],
+          exps: [
+            '共同積蓄屬於兩個人的未來，動用前必須雙方同意是最基本的保護原則，也能替對方擋掉不好意思拒絕的人情壓力。',
+            '區分「共同資金」與「個人資金」能避免許多家庭摩擦，但仍建議確認該筆借款不會間接影響他的基本生活費。',
+            '提前商量不是為了干涉，而是兩個人一起評估風險與還款可能性，讓彼此站在同一陣線。'
+          ]
+        },
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '每個月底結算時，如果發現「共同儲蓄」沒有達標，你傾向怎麼調整？',
+          opts: ['下個月先減少外食或娛樂開銷，把缺口補回來', '檢視是目標設太高，還是遇到突發必要支出', '各自多補一點進去，維持原定進度'],
+          exps: [
+            '具備強烈的目標執行力，但記得用「我們一起省下來做某件期待的事」來溝通，才不會像在懲罰彼此。',
+            '定期回顧目標是否貼近現實非常重要，過於緊繃的儲蓄率容易讓關係失去生活樂趣。',
+            '偶爾用個人餘裕補位能快速達成目標，但若連續數月都需補貼，代表共同預算表需要重新校準。'
+          ]
+        },
+        {
+          cat: '金錢控管節奏 · 實景題',
+          q: '對於「投資理財」（如買股票、基金），你們的步調不一致時怎麼辦？',
+          opts: ['各自管理各自的投資，盈虧自負不互相責怪', '共同資金只放定存或低風險標的，高風險各自玩', '一起上課或研究，找出兩人都安心的配置比例'],
+          exps: [
+            '把投資風險隔離在個人帳戶內，能有效防止市場波動時變成情侶吵架的導火線。',
+            '「共同求穩、個人求快」是最健康的雙軌制，既守住共同底氣，也不限制彼此的理財性格。',
+            '願意一起學習代表你們把理財視為共同成長的一環，討論時記得先確認彼此能承受的最大虧損。'
+          ]
+        }
+      ],
+      security: [
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '傳訊息給伴侶後發現「已讀不回」超過三小時，你的內心小劇場通常是？',
+          opts: ['先猜他可能在忙或開會，晚點再看看', '有點在意，會忍不住想是不是哪裡惹他不開心', '希望對方忙之前能先說一聲「等下忙」，我就不會亂想'],
+          exps: [
+            '你擁有較高的安全感基石，能把「沒回訊息」與「不愛我」分開來看，給予彼此穩定的呼吸空間。',
+            '已讀不回容易觸動你的焦慮開關；練習在心裡先給自己三個合理的解釋，能有效降低內耗。',
+            '非常實際的做法！直接告訴伴侶「一句『等下開會』就能讓我安心很多」，是最溫柔也最有效率的安全感建立方式。'
+          ]
+        },
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '伴侶晚上跟朋友聚餐（現場有異性朋友），什麼樣的互動會讓你最安心？',
+          opts: ['出門說一聲、到家報個平安就好', '偶爾傳一張食物或現場照片，讓我知道你在哪', '只要事先知道有誰在場，我就完全放心'],
+          exps: [
+            '簡短的出發與到家報備，代表信任與尊重並存，不會讓聚會變成遙控查勤的壓力。',
+            '分享當下的小片段能帶來「雖然不在身邊但心裡有你」的參與感，是提升安全感的加分小動作。',
+            '透明的社交資訊能消除未知帶來的不安，建議伴侶主動自然提起，而不是等到被問才說。'
+          ]
+        },
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '吵架情緒快失控時，對方說「我現在需要冷靜一下」，你的感受是？',
+          opts: ['可以接受，但希望約好什麼時候回來繼續聊', '會覺得被冷暴力或被推開，當下更想把話講清楚', '我也剛好需要空間整理思緒，各自冷靜很好'],
+          exps: [
+            '「有期限的暫停」是成熟溝通的關鍵：既不逼對方在氣頭上說話，也不讓自己陷入無止盡的等待焦慮。',
+            '追逐型反應往往源於「怕問題沒解決關係就斷了」；讓對方先抱抱你再暫停十分鐘，能大幅緩解被拋下的感覺。',
+            '兩個人都懂得先降溫再對話，能避免很多傷人的氣話，記得冷靜完要主動給彼此一個台階和擁抱。'
+          ]
+        },
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '發現伴侶的手機裡還留著前任的聯絡方式或合照，你會在意嗎？',
+          opts: ['如果只是懶得刪且沒聯絡，我不太在意', '對話可以留著不聯繫，但希望明顯的親密合照能處理掉', '希望至少在交往穩定後主動清理，給我明確的界線'],
+          exps: [
+            '你對現在的關係很有自信，能區分「過去的紀錄」與「現在的忠誠」。',
+            '這是非常合理的界線需求：不否定過去，但希望眼前的生活空間能清爽地留給現在的彼此。',
+            '在安全感這件事上沒有標準答案，溫和表達你的介意程度，觀察對方是否願意為了你的安心而調整。'
+          ]
+        },
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '當你工作受挫或心情低落時，伴侶怎麼做最能讓你感到被接住？',
+          opts: ['什麼都不用說，先抱著我聽我抱怨就好', '幫我一起分析問題，給我具體的建議', '幫我買份喜歡的食物，安靜陪在旁邊'],
+          exps: [
+            '你最需要的是「情緒共鳴」，過早給建議反而會讓你覺得沒被理解；直接告訴對方「我現在只需要你聽我說」。',
+            '你習慣透過解決問題來獲得掌控感，但記得確認對方是不是也有足夠的能量陪你拆解煩惱。',
+            '行動派的溫柔陪伴最適合你，不需太多言語就能感受到「有人站在我這邊」。'
+          ]
+        },
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '在社群媒體上（IG / 限動），你希望另一半如何展現你們的關係？',
+          opts: ['偶爾發一下日常或特別節日就好，不必太高調', '完全不發也沒關係，現實相處好比較重要', '希望至少能讓身邊朋友知道他不是單身'],
+          exps: [
+            '適度的分享能帶來被公開肯定的甜度，同時保有兩人的私密界線。',
+            '你更看重真實相處的質感而非網路形象，只要私下互動足夠溫暖就不會缺乏安全感。',
+            '「被公開承認」對許多人而言是重要的安全感來源；如果對方習慣低調，可以討論出一個雙方都舒服的折衷方式。'
+          ]
+        },
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '如果兩個人因為工作或學業需要「遠距離」半年，你最擔心什麼？',
+          opts: ['生活圈漸行漸遠，漸漸找不到共同話題', '突然需要人陪或生病時，對方不在身邊', '視訊與聯絡頻率變少，感覺自己不重要了'],
+          exps: [
+            '預先建立「共同追同一部劇」或「每週共享歌單」的小習慣，能幫你們在物理距離之外維持共同生活感。',
+            '遠距離最考驗無力感；事先約好「緊急支援機制」（如叫外送、語音陪伴）能讓獨自撐過低潮變得容易些。',
+            '質比量更重要：與其每天敷衍報備，不如約定好每週兩次「專心不滑手機的 30 分鐘視訊」。'
+          ]
+        },
+        {
+          cat: '安全感與依附 · 實景題',
+          q: '你認為「看對方的手機」在情侶關係裡是什麼樣的存在？',
+          opts: ['完全不需要看，信任是感情的基本底線', '知道彼此密碼但平常不會去翻，有需要時坦蕩即可', '偶爾想看時對方願意給我看，能讓我更安心'],
+          exps: [
+            '高度尊重隱私與邊界，只要日常溝通夠透明，不看手機反而讓關係更自由。',
+            '「有權限但不濫用」是許多伴侶的黃金平衡點：密碼代表坦蕩，不翻代表信任。',
+            '想看手機往往是因為最近累積了某些不安訊號；與其翻找證據，不如先誠實說出「我最近有點沒安全感」。'
+          ]
+        }
+      ],
+      material: [
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '生日或紀念日時，你對「禮物與慶祝儀式」的期待偏向哪一種？',
+          opts: ['預算不用高，但一定要有手寫卡片或用心準備的小驚喜', '一起吃頓好的或去趟小旅行，把錢花在共同體驗上', '希望能收到對方挑的實用或夢幻單品，價格在能力範圍內即可'],
+          exps: [
+            '你最看重「被放在心上」的證明，時間與心意對你來說遠比標價重要；記得讓對方知道你很喜歡收到文字。',
+            '「體驗型消費」能創造長久的共同回憶，比單純送物品更能加深兩人的連結。',
+            '直接許願清單或給出明確方向，能讓對方送禮不踩雷，也讓你的期待穩穩被滿足。'
+          ]
+        },
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '一起出國或國內小旅行時，你們對「住宿與交通」的標準不同怎麼辦？',
+          opts: ['平時住乾淨簡約的青旅/商旅，省下來的錢去吃大餐', '我願意多出一點預算升級住宿，因為睡得好很重要', '折衷安排：前兩天住平價，最後一晚住好一點的飯店享受'],
+          exps: [
+            '你們屬於「體驗與美食優先」的旅伴，出發前先對齊每天的餐飲與住宿比例，就能玩得盡興。',
+            '如果雙方對品質的門檻不同，由「更在意的那一方」主動補差價升級，是既體貼又不委屈彼此的解法。',
+            '「前緊後鬆」的混合安排能兼顧預算與儀式感，讓整趟旅行收在最舒服的記憶點。'
+          ]
+        },
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '看到伴侶花錢買了一個你覺得「完全不實用」的東西，你通常會？',
+          opts: ['只要是他自己的錢且他開心，我就支持不碎念', '會忍不住問一句「這個買來要幹嘛？」，擔心他亂花錢', '笑著吐槽兩句，但還是尊重他的小快樂'],
+          exps: [
+            '你懂得尊重每個人不同的「快樂價值觀」；對你來說沒用的東西，可能是他紓壓的重要出口。',
+            '你的出發點往往是關心未來的共同生活，但直接質疑很容易讓對方防衛；試著改說「你看起來好喜歡這個喔」。',
+            '帶著幽默感的輕鬆互動，既表達了你的想法，又不會讓花錢變成沉重的罪惡感。'
+          ]
+        },
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '對於「日常生活品質」（如外送費、搭計程車、買咖啡），你的消費態度是？',
+          opts: ['花錢買時間與體力很值得，累的時候就該對自己好', '能省則省，平常多搭大眾運輸或自己煮，存下來買大的', '平日節制一點，週末或特別累的時候才放寬標準'],
+          exps: [
+            '你重視當下的身心舒適度，避免過度苦行；只要每月總額控制在預算內，花錢買快樂與休息是合理的投資。',
+            '強大的延遲享樂能力能幫你們快速累積資產，但記得偶爾也要允許彼此有一點「無罪惡感的小確幸」。',
+            '「平日自律、週末彈性」是最容易長期維持的節奏，不容易因為壓抑太久而報復性消費。'
+          ]
+        },
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '如果兩人收入有明顯差距，在物質生活與約會開銷上該怎麼平衡？',
+          opts: ['配合收入較低一方的舒適預算，不讓對方有壓力', '收入較高的一方多負擔一些，維持雙方都喜歡的品質', '建立分級制度：日常平分，高價餐廳或旅行由高收入方多出'],
+          exps: [
+            '以「雙方都無壓力」為基準點，能保護關係裡的自尊與長期平衡，不會讓約會變成經濟負擔。',
+            '願意多分享資源代表照顧的心意，但記得給予對方透過其他生活細節回饋的空間，關係才不會失衡。',
+            '分級制度既保留了日常的對等感，又不犧牲共同創造美好體驗的機會，是非常成熟的協調方式。'
+          ]
+        },
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '挑選出租屋或未來的共同居所時，你最不願意妥協的物質條件是？',
+          opts: ['採光、隔音與周邊治安，回家一定要能真正放鬆', '空間大小與收納機能，東西太多會讓人心煩', '通勤時間與交通便利性，不想把生命浪費在搭車上'],
+          exps: [
+            '環境的安靜與舒適直接影響情緒穩定度；先把「絕對不能妥協的底線」列出來，找房時效率會高很多。',
+            '清楚的空間感能減少同居摩擦，若預算有限，可透過定期斷捨離與垂直收納來換取清爽感。',
+            '重視時間成本代表你把下班後的相處時間看得很重，多出的房租其實是在買回兩人的陪伴時數。'
+          ]
+        },
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '朋友結婚或長輩過節時，對於「紅包與人情禮數」的金額拿捏？',
+          opts: ['依照市場行情與交情深淺，該給的體面不能省', '量力而為，心意到了就好，不跟別人比較排場', '雙方先各自討論好自家親友的標準，各自負責'],
+          exps: [
+            '重視人情往來與社交體面，提前把年度人情預算編列進共同計畫，就不會臨時覺得荷包大失血。',
+            '不被外部排場綁架能守住自己的財務節奏，只要伴侶之間對這個原則有共識就非常自在。',
+            '「各自處理各自原生家庭的人情標準」能大幅減少「為什麼你包這麼多／這麼少」的無謂爭執。'
+          ]
+        },
+        {
+          cat: '物質與消費觀 · 實景題',
+          q: '你認為一段長久關係裡，「物質基礎」與「情緒價值」哪個更關鍵？',
+          opts: ['物質是底氣，有穩定經濟才不會每天為柴米油鹽吵架', '情緒價值更重要，願意傾聽與體諒才能一起度過低谷', '兩者相輔相成，但至少要對「什麼叫夠用」有共同標準'],
+          exps: [
+            '務實的看法能幫關係避開許多現實風險，但同時別忘了在忙碌賺錢時，留一點溫柔給彼此。',
+            '高度重視情感連結的你，在面對生活波動時非常有韌性；搭配基本的風險預備金會讓這份愛更安穩。',
+            '「對夠用有共識」是最核心的答案：貧賤夫妻百事哀往往不是因為真的窮，而是兩個人對「想要的生活」落差太大。'
+          ]
+        }
+      ]
+    };
+
+    var currentCategory = 'money';
+    var currentIndex = 0;
+    var currentSelectedOpt = 0;
+
+    function getActiveList() {
+      if (currentCategory === 'all') {
+        return quizBank.money.concat(quizBank.security, quizBank.material);
+      }
+      return quizBank[currentCategory];
+    }
+
+    function renderQuestion() {
+      var list = getActiveList();
+      var item = list[currentIndex];
+      var total = list.length;
+      var numStr = (currentIndex + 1 < 10 ? '0' : '') + (currentIndex + 1);
+      var totalStr = (total < 10 ? '0' : '') + total;
+
+      document.getElementById('quiz-cat-label').textContent = item.cat;
+      document.getElementById('quiz-progress-text').textContent = numStr + ' / ' + totalStr;
+      document.getElementById('quiz-progress-bar').style.width = (((currentIndex + 1) / total) * 100) + '%';
+      document.getElementById('quiz-question-title').textContent = item.q;
+
+      var container = document.getElementById('quiz-options-container');
+      container.innerHTML = '';
+      item.opts.forEach(function (optText, idx) {
+        var isSelected = idx === currentSelectedOpt;
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = function () { selectQuizOption(idx); };
+        btn.className = isSelected
+          ? 'quiz-option w-full text-left p-gutter-md rounded-md bg-light-surface-container-low border border-light-primary text-light-on-surface flex items-center justify-between gap-gutter-sm transition-colors duration-state-change'
+          : 'quiz-option w-full text-left p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low';
+
+        var spanText = document.createElement('span');
+        spanText.className = 'font-body text-body-md';
+        spanText.setAttribute('data-design-text-token', 'body-md');
+        spanText.textContent = optText;
+
+        var icon = document.createElement('span');
+        icon.className = isSelected
+          ? 'material-symbols-outlined text-light-primary shrink-0'
+          : 'material-symbols-outlined text-light-on-surface-variant shrink-0';
+        icon.setAttribute('aria-hidden', 'true');
+        if (isSelected) {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          icon.textContent = 'check_circle';
+        } else {
+          icon.textContent = 'radio_button_unchecked';
+        }
+
+        btn.appendChild(spanText);
+        btn.appendChild(icon);
+        container.appendChild(btn);
+      });
+
+      document.getElementById('quiz-explanation-text').textContent = item.exps[currentSelectedOpt];
+    }
+
+    function selectQuizOption(idx) {
+      currentSelectedOpt = idx;
+      renderQuestion();
+    }
+
+    function nextQuestion() {
+      var list = getActiveList();
+      currentIndex = (currentIndex + 1) % list.length;
+      currentSelectedOpt = 0;
+      renderQuestion();
+    }
+
+    function prevQuestion() {
+      var list = getActiveList();
+      currentIndex = (currentIndex - 1 + list.length) % list.length;
+      currentSelectedOpt = 0;
+      renderQuestion();
+    }
+
+    function switchQuizCategory(cat, clickedChip) {
+      currentCategory = cat;
+      currentIndex = 0;
+      currentSelectedOpt = 0;
+
+      document.querySelectorAll('.quiz-cat-chip').forEach(function (chip) {
+        var isMatch = chip.getAttribute('data-quiz-cat') === cat;
+        chip.className = isMatch
+          ? 'quiz-cat-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change'
+          : 'quiz-cat-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0 transition-colors duration-state-change hover:bg-light-surface-container-low';
+      });
+
+      renderQuestion();
+    }
+
+    function jumpToCategory(cat) {
+      switchQuizCategory(cat);
+      var el = document.getElementById('active-quiz-section');
+      if (el && el.scrollIntoView) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  </script>
+
+
+</body></html>
